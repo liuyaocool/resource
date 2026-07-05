@@ -10,6 +10,7 @@
 ./file/spice-guest.exe
 ./file/ULtraISO9_cn_9.7.0.3476.exe
 ./file/ULtraISO9_code
+./file/XMouseButtonControlSetup.2.20.5.exe
 ./font/cn/华康翩翩体W5.ttf
 ./font/cn/新蒂下午茶专业版.ttf
 ./font/cn/新蒂小丸子体.ttf
