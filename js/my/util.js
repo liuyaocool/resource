@@ -164,13 +164,12 @@ function copyToClipboardOld(str) {
     if (!dom) {
         let textDom = document.createElement('textarea');
         textDom.id = "lyCopyContainer";
-        textDom.style.position = 'absolute';
+        textDom.style.position = 'fixed';
         textDom.style.top = '-100%';
         document.body.append(textDom);
         dom = document.getElementById("lyCopyContainer");
     }
     dom.value = str;
-    dom.setSelectionRange(0, str.length);
     dom.select();
     document.execCommand('copy');
 }
