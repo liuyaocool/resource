@@ -1,0 +1,185 @@
+#!/usr/bin/env bash
+fn=$(basename $0)
+fn_tmp=dkadfhdfdkjfhtmpfiletadkjfhd
+head -n $(grep -nx "exit" $fn | cut -d: -f1) $fn > $fn_tmp
+# ======= 代码开始 =========
+find ./ \( \
+	-path ./.git \
+	-o -path ./文件需小于25M.txt \
+	-o -path ./filelist \
+	-o -path ./upFileList.sh \
+	-o -path ./fileList.txt \
+	-o -path ./index.html \
+	-o -path ./.gitignore \
+	-o -path ./.idea \
+\) -prune -o -type f -print | sort -k 1 >> $fn_tmp
+# ======= 代码结束 =========
+chmod +x $fn_tmp
+mv $fn_tmp $fn
+exit
+./config/lyproxy.json
+./css/effect/wag.css
+./dkadfhdfdkjfhtmpfiletadkjfhd
+./file/360P2/360POP-P2-DEBUG-V1.0.42.42668.bin
+./file/360P2/360POP-P2-V1.0.25.36330.bin
+./file/360P2/breed-mt7628-hiwifi-hc5661a.bin
+./file/360P2/luci-theme-argon_2.3.2-r20250207_all.ipk
+./file/360P2/openwrt-24.10.2-ramips-mt76x8-mediatek_mt7628an-eval-board-squashfs-sysupgrade.bin
+./file/360P2/puttytel.exe
+./file/kmspico.exe
+./file/kvm/winfsp-2.1.25156.msi
+./file/spice-guest.exe
+./file/ULtraISO9_cn_9.7.0.3476.exe
+./file/ULtraISO9_code
+./file/XMouseButtonControlSetup.2.20.5.exe
+./font/cn/华康翩翩体W5.ttf
+./font/cn/新蒂下午茶专业版.ttf
+./font/cn/新蒂小丸子体.ttf
+./font/cn/新蒂泡芙体.ttf
+./font/cn/新蒂绿豆体.otf
+./font/cn/新蒂黑板报体.ttf
+./font/cn/方正咆哮简体.ttf
+./font/cn/方正喵呜体.ttf
+./font/cn/方正寂地绘本简体.ttf
+./font/cn/方正淘乐简体.ttf
+./font/cn/汉仪PP体简.ttf
+./font/cn/汉仪乐喵体W.ttf
+./font/cn/汉仪乐喵体简.ttf
+./font/cn/汉仪井柏然体简.ttf
+./font/cn/汉仪伊宁隶简.ttf
+./font/cn/汉仪寒石体.ttf
+./font/cn/汉仪小麦体简.ttf
+./font/cn/汉仪帅线体W.ttf
+./font/cn/汉仪平安行简.ttf
+./font/cn/汉仪悠然体简.ttf
+./font/cn/汉仪时光体W.ttf
+./font/cn/汉仪晴空体W.ttf
+./font/cn/汉仪柏京体简.ttf
+./font/cn/汉仪歪歪体简.ttf
+./font/cn/汉仪糖糖体简.ttf
+./font/cn/汉仪良品线简.ttf
+./font/cn/汉仪跳跳体简.ttf
+./font/cn/汉仪郭敬明字体.ttf
+./font/cn/汉仪黑仔体.ttf
+./font/cn/汉仪黑荔枝体简.ttf
+./font/cn/造字工房情书体.otf
+./font/en/Aamonoline.ttf
+./font/en/AmeliaScript.otf
+./font/en/AntroVectra.otf
+./font/en/Bahagia.otf
+./font/en/BrownhillScript.otf
+./font/en/BrownhillScript.ttf
+./font/en/ConnoisseursTypeface.ttf
+./font/en/CursiveScript.otf
+./font/en/CursiveScript.ttf
+./font/en/hallelujahdemowoff.ttf
+./font/en/Holland.otf
+./font/en/JullianRegular.otf
+./font/en/JullianRegular.ttf
+./font/en/LarquetteTypeface.otf
+./font/en/LarquetteTypeface.ttf
+./font/en/LisbonScript.otf
+./font/en/MademoiselleNS.ttf
+./font/en/OhwonderRegular.otf
+./font/en/OhwonderRegular.ttf
+./font/en/OhWonderSansRegular.otf
+./font/en/OhWonderUprightRegular.otf
+./font/en/OhWonderUprightRegular.ttf
+./font/en/OraqleScript.otf
+./font/en/OraqleScript.ttf
+./font/en/Quentin.otf
+./font/en/RainbowParty.ttf
+./font/en/SaltedMochaRegular.otf
+./font/en/SantanaScript.otf
+./font/en/ShorelinesScriptBold.otf
+./font/en/SignaturaMonoline.otf
+./font/en/SignaturaMonoline.ttf
+./font/en/TormentorRegular.otf
+./font/en/TormentorRegular.ttf
+./font/en/WildernessTypefaceRegular.ttf
+./font/fontcn.html
+./font/fonten.html
+./font/other/termux_font.ttf
+./img/coding.gif
+./img/coding.jpg
+./img/giphy.gif
+./img/party_parrot.gif
+./img/working.gif
+./js/effect/bgRgbDown.js
+./js/effect/mouseGerm.js
+./js/file/xlsx.full.min.js
+./js/flvjs/flv.js
+./js/flvjs/flv.min.js
+./js/hl.11.9.0/css/gradient-dark.css
+./js/hl.11.9.0/css/gradient-dark.min.css
+./js/hl.11.9.0/css/night-owl.css
+./js/hl.11.9.0/css/night-owl.min.css
+./js/hl.11.9.0/css/vs2015.css
+./js/hl.11.9.0/css/vs2015.min.css
+./js/hl.11.9.0/highlight.js
+./js/hl.11.9.0/highlight.min.js
+./js/hl.11.9.0/languages/bash.js
+./js/hl.11.9.0/languages/bash.min.js
+./js/hl.11.9.0/languages/c.js
+./js/hl.11.9.0/languages/cmake.js
+./js/hl.11.9.0/languages/cmake.min.js
+./js/hl.11.9.0/languages/c.min.js
+./js/hl.11.9.0/languages/cpp.js
+./js/hl.11.9.0/languages/cpp.min.js
+./js/hl.11.9.0/languages/css.js
+./js/hl.11.9.0/languages/css.min.js
+./js/hl.11.9.0/languages/dockerfile.js
+./js/hl.11.9.0/languages/dockerfile.min.js
+./js/hl.11.9.0/languages/gradle.js
+./js/hl.11.9.0/languages/gradle.min.js
+./js/hl.11.9.0/languages/groovy.js
+./js/hl.11.9.0/languages/groovy.min.js
+./js/hl.11.9.0/languages/http.js
+./js/hl.11.9.0/languages/http.min.js
+./js/hl.11.9.0/languages/java.js
+./js/hl.11.9.0/languages/java.min.js
+./js/hl.11.9.0/languages/javascript.js
+./js/hl.11.9.0/languages/javascript.min.js
+./js/hl.11.9.0/languages/json.js
+./js/hl.11.9.0/languages/json.min.js
+./js/hl.11.9.0/languages/lua.js
+./js/hl.11.9.0/languages/lua.min.js
+./js/hl.11.9.0/languages/makefile.js
+./js/hl.11.9.0/languages/makefile.min.js
+./js/hl.11.9.0/languages/nginx.js
+./js/hl.11.9.0/languages/nginx.min.js
+./js/hl.11.9.0/languages/pgsql.js
+./js/hl.11.9.0/languages/pgsql.min.js
+./js/hl.11.9.0/languages/plaintext.js
+./js/hl.11.9.0/languages/plaintext.min.js
+./js/hl.11.9.0/languages/powershell.js
+./js/hl.11.9.0/languages/powershell.min.js
+./js/hl.11.9.0/languages/properties.js
+./js/hl.11.9.0/languages/properties.min.js
+./js/hl.11.9.0/languages/scss.js
+./js/hl.11.9.0/languages/scss.min.js
+./js/hl.11.9.0/languages/shell.js
+./js/hl.11.9.0/languages/shell.min.js
+./js/hl.11.9.0/languages/sql.js
+./js/hl.11.9.0/languages/sql.min.js
+./js/hl.11.9.0/languages/x86asm.js
+./js/hl.11.9.0/languages/x86asm.min.js
+./js/hl.11.9.0/languages/xml.js
+./js/hl.11.9.0/languages/xml.min.js
+./js/hl.11.9.0/languages/yaml.js
+./js/hl.11.9.0/languages/yaml.min.js
+./js/hl.11.9.0/style.md
+./js/md/markdown-it.14.0.0.min.js
+./js/my/util.js
+./js/qrcode/delib1/jimp.js
+./js/qrcode/delib1/jsQR.js
+./js/qrcode/delib2/cli-qrcode.js
+./js/qrcode/delib2/oepncv.js
+./js/qrcode/delib2/qr-cli.js
+./js/qrcode/en/qrcode.js
+./js/qrcode/en/qrcode.min.js
+./js/three/three.min.js
+./js/vue/vue3.esm-browser.js
+./js/vue/vue3.global.js
+./js/vue/vue.js
+./js/vue/vue.min.js

@@ -30,16 +30,22 @@
     <ol id="data"></ol>
 <script>
     let data = [];
-    fetch('fileList.txt').then(resp => {
-        if(resp.ok) resp.text().then(str => {
-            let sp = str.split('\n'), htmlStr = '';
+
+    (async function getlist() {
+        let resp = await fetch('filelist');
+        let str = await resp.text();
+        let sp = str.split('\n'), htmlStr = '', start = false;
             sp.forEach(p => {
                 if (!p) return;
+                if (p.trim() == 'exit') {
+                    start = true;
+                    return;
+                }
+                if (!start) return; 
                 htmlStr += `<li><a href="${p}">${p.substring(2).replaceAll('/', ' / ')}</a></li>`
             });
             document.getElementById('data').innerHTML = htmlStr;
-        });
-    });
+    })()
 </script>
 </body>
 </html>
